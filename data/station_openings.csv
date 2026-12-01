@@ -1,0 +1,53 @@
+station_id,name,line,system,opening_date,closing_date,status,lat,lon,x_ft,y_ft,coordinate_source,source_name,fix_note
+convention-center,Convention Center Station,T,Tacoma T Line,2003-08-22,,open,47.24949910529878,-122.43849679605643,1241763.45,95166.52,stations_with_opening_dates.csv,Convention Center Station,opening 2003-08-23 -> 2003-08-22 (Tacoma Link opening day)
+south-25th-street,South 25th Street Station,T,Tacoma T Line,2003-08-22,,open,47.23910445495524,-122.43420337780124,1242750.74,91353.48,stations_with_opening_dates.csv,South 25th Street Station,opening 2003-08-23 -> 2003-08-22 (Tacoma Link opening day)
+tacoma-dome,Tacoma Dome Station,T,Tacoma T Line,2003-08-22,,open,47.23983221298647,-122.42810887024271,1244269.95,91587.45,stations_with_opening_dates.csv,Tacoma Dome Station,opening 2003-08-23 -> 2003-08-22 (Tacoma Link opening day)
+theater-district-s-9th-original,Theater District/S 9th (original),T,Tacoma T Line,2003-08-22,2022-08-01,closed,47.256197665762066,-122.43999790502198,1241441.7,97617.2,stations_with_opening_dates.csv,Theater District Station,"original 2003 station at S 9th: opening 2011-09-15 -> 2003-08-22, closed 2022-08-01 (relocated to Old City Hall)"
+union,Union Station,T,Tacoma T Line,2003-08-22,,open,47.244867699466106,-122.43656766174364,1242207.31,93467.5,stations_with_opening_dates.csv,Union Station,opening 2003-08-23 -> 2003-08-22 (Tacoma Link opening day)
+beacon-hill,Beacon Hill Station,1,Link 1/2 Line,2009-07-18,,open,47.579503278675396,-122.31171937977113,1275558.05,214887.87,stations_with_opening_dates.csv,Beacon Hill Station,
+columbia-city,Columbia City Station,1,Link 1/2 Line,2009-07-18,,open,47.559733479093524,-122.29269164901964,1280116.74,207588.21,stations_with_opening_dates.csv,Columbia City Station,
+international-district,International District Station,1,Link 1/2 Line,2009-07-18,,open,47.59835590573666,-122.3279400798595,1271688.87,221840.68,stations_with_opening_dates.csv,International District Station,
+mount-baker,Mount Baker Station,1,Link 1/2 Line,2009-07-18,,open,47.5765542659074,-122.29764641952957,1279010.34,213745.97,stations_with_opening_dates.csv,Mount Baker Station,
+othello,Othello Station,1,Link 1/2 Line,2009-07-18,,open,47.53798751242608,-122.28152937816387,1282723.03,199605.38,stations_with_opening_dates.csv,Othello Station,
+pioneer-square,Pioneer Square Station,1,Link 1/2 Line,2009-07-18,,open,47.602566155354694,-122.33115975493435,1270924.54,223391.58,stations_with_opening_dates.csv,Pioneer Square Station,
+rainier-beach,Rainier Beach Station,1,Link 1/2 Line,2009-07-18,,open,47.52239207241741,-122.27933077358827,1283159.12,193907.51,stations_with_opening_dates.csv,Rainier Beach Station,
+sodo,SODO Station,1,Link 1/2 Line,2009-07-18,,open,47.58107543615054,-122.32736118971324,1271709.3,215535.78,stations_with_opening_dates.csv,SODO Station,
+stadium,Stadium Station,1,Link 1/2 Line,2009-07-18,,open,47.59110919970959,-122.32709225589583,1271846.7,219193.77,stations_with_opening_dates.csv,Stadium Station,
+symphony,Symphony Station,1,Link 1/2 Line,2009-07-18,,open,47.60781602062381,-122.33596416070446,1269776.89,225329.29,stations_with_opening_dates.csv,Symphony Station,
+tukwila-international-blvd,Tukwila International Blvd Station,1,Link 1/2 Line,2009-07-18,,open,47.46400768643787,-122.28801037402243,1280612.38,172655.15,stations_with_opening_dates.csv,Tukwila International Blvd Station,
+westlake,Westlake Station,1,Link 1/2 Line,2009-07-18,,open,47.6115407866913,-122.33669530718257,1269623.11,226691.22,stations_with_opening_dates.csv,Westlake Station,
+airport-seatac,Airport / SeaTac Station,1,Link 1/2 Line,2009-12-19,,open,47.445382255353806,-122.29681630803138,1278305.35,165903.76,stations_with_opening_dates.csv,Airport / SeaTac Station,
+theater-district,Theater District Station,T,Tacoma T Line,2011-09-15,,open,47.253112758981736,-122.43931653212803,1241587.4,96488.63,stations_with_opening_dates.csv,Commerce Street,"Commerce St/S 11th: opened 2011-09-15 (was blank), now named Theater District; line T added"
+capitol-hill,Capitol Hill Station,1,Link 1/2 Line,2016-03-19,,open,47.619060971310134,-122.32012760260778,1273761.93,229354.42,stations_with_opening_dates.csv,Capitol Hill Station,
+university-of-washington,University of Washington Station,1,Link 1/2 Line,2016-03-19,,open,47.6500643669192,-122.30362479757872,1278047.24,240583.13,stations_with_opening_dates.csv,University of Washington Station,
+angle-lake,Angle Lake Station,1,Link 1/2 Line,2016-09-24,,open,47.42270272006722,-122.29771402558085,1277925.84,157636.77,stations_with_opening_dates.csv,Angle Lake Station,
+northgate,Northgate Station,1,Link 1/2 Line,2021-10-02,,open,47.703043795718344,-122.32819324008057,1272368.14,260021.23,stations_with_opening_dates.csv,Northgate Station,
+roosevelt,Roosevelt Station,1,Link 1/2 Line,2021-10-02,,open,47.676638621665894,-122.3158587123039,1275219.13,250332.56,stations_with_opening_dates.csv,Roosevelt Station,
+u-district,U District Station,1,Link 1/2 Line,2021-10-02,,open,47.66042844981317,-122.31423260406,1275505.87,244413.02,stations_with_opening_dates.csv,U District Station,
+6th-avenue,6th Avenue Station,T,Tacoma T Line,2023-09-16,,open,47.257138553751034,-122.45288818663565,1238248.39,98027.43,stations_with_opening_dates.csv,6th Avenue Station,
+hilltop-district,Hilltop District Station,T,Tacoma T Line,2023-09-16,,open,47.25199709184907,-122.45171389278161,1238500.51,96146.26,stations_with_opening_dates.csv,Hilltop District Station,
+old-city-hall,Old City Hall Station,T,Tacoma T Line,2023-09-16,,open,47.25750381285962,-122.44033045983457,1241369.08,98095.26,stations_with_opening_dates.csv,Old City Hall Station,
+s-4th,S 4th Station,T,Tacoma T Line,2023-09-16,,open,47.26109213714586,-122.44249285490936,1240859.56,99415.1,stations_with_opening_dates.csv,S 4th Station,
+st-joseph,St. Joseph Station,T,Tacoma T Line,2023-09-16,,open,47.24472684231191,-122.45006167624685,1238855.07,93486.25,stations_with_opening_dates.csv,St. Joseph Station,
+stadium-district,Stadium District Station,T,Tacoma T Line,2023-09-16,,open,47.264614778401565,-122.44844427443095,1239408.98,100730.73,stations_with_opening_dates.csv,Stadium District Station,
+tacoma-general,Tacoma General Station,T,Tacoma T Line,2023-09-16,,open,47.260235865453076,-122.45358850567881,1238098.3,99160.64,stations_with_opening_dates.csv,Tacoma General Station,
+bel-red-130th,Bel-Red/130th Station,2,Link 1/2 Line,2024-04-27,,open,47.62444836243544,-122.16564032418259,1311890.03,230621.45,stations_with_opening_dates.csv,Bel-Red/130th Station,
+bellevue-downtown,Bellevue Downtown Station,2,Link 1/2 Line,2024-04-27,,open,47.61522315275559,-122.19208430387796,1305310.54,227370.95,stations_with_opening_dates.csv,Bellevue Downtown Station,
+east-main,East Main Station,2,Link 1/2 Line,2024-04-27,,open,47.60818768250523,-122.19114714958815,1305496.37,224800.97,stations_with_opening_dates.csv,East Main Station,
+overlake-village,Overlake Village Station,2,Link 1/2 Line,2024-04-27,,open,47.63630963189366,-122.1389196072359,1318551.79,234834.48,stations_with_opening_dates.csv,Overlake Village Station,
+redmond-technology,Redmond Technology Station,2,Link 1/2 Line,2024-04-27,,open,47.64484158354325,-122.13362821464632,1319908.74,237924.11,stations_with_opening_dates.csv,Redmond Technology Station,
+south-bellevue,South Bellevue Station,2,Link 1/2 Line,2024-04-27,,open,47.58655600296554,-122.19039580512896,1305542.55,216908.45,stations_with_opening_dates.csv,South Bellevue Station,
+spring-district-120th,Spring District/120th Station,2,Link 1/2 Line,2024-04-27,,open,47.62377319022675,-122.17857308098696,1308697.0,230430.68,stations_with_opening_dates.csv,Spring District/120th Station,
+wilburton,Wilburton Station,2,Link 1/2 Line,2024-04-27,,open,47.617967347826415,-122.1837617926794,1307380.48,228335.65,stations_with_opening_dates.csv,Wilburton Station,
+lynnwood-city-center,Lynnwood City Center Station,1,Link 1/2 Line,2024-08-30,,open,47.81563331492936,-122.29473826630114,1281383.99,300924.63,stations_with_opening_dates.csv,Lynnwood City Center Station,
+mountlake-terrace,Mountlake Terrace Station,1,Link 1/2 Line,2024-08-30,,open,47.78499656843638,-122.31477626591132,1276246.57,289845.5,stations_with_opening_dates.csv,Mountlake Terrace Station,
+shoreline-north-185th,Shoreline North/185th Station,1,Link 1/2 Line,2024-08-30,,open,47.76407546312781,-122.32283587288623,1274117.88,282253.83,stations_with_opening_dates.csv,Shoreline North/185th Station,
+shoreline-south-148th,Shoreline South/148th Station,1,Link 1/2 Line,2024-08-30,,open,47.73609558752993,-122.32521860437463,1273334.14,272060.95,stations_with_opening_dates.csv,Shoreline South/145th Station,renamed from Shoreline South/145th (current name)
+downtown-redmond,Downtown Redmond Station,2,Link 1/2 Line,2025-05-10,,open,47.671644878242816,-122.11848005664581,1323805.55,247636.94,stations_with_opening_dates.csv,Downtown Redmond Station,
+marymoor-village,Marymoor Village Station,2,Link 1/2 Line,2025-05-10,,open,47.66726324839846,-122.10979962420808,1325917.39,246003.3,stations_with_opening_dates.csv,Marymoor Village Station,
+federal-way-transit-center,Federal Way Transit Center Station,1,Link 1/2 Line,2025-12-06,,open,47.315858904209115,-122.30385129384031,1275662.13,118699.81,stations_with_opening_dates.csv,Federal Way Transit Center Station,
+kent-des-moines,Kent/Des Moines Station,2,Link 1/2 Line,2025-12-06,,open,47.389492135372976,-122.29441226693318,1278513.08,145509.33,stations_with_opening_dates.csv,Kent/Des Moines Station,
+star-lake,Star Lake Station,1,Link 1/2 Line,2025-12-06,,open,47.35937254689823,-122.29738759118679,1277567.18,134538.72,stations_with_opening_dates.csv,Star Lake Station,
+judkins-park,Judkins Park Station,2,Link 1/2 Line,2026-03-28,,open,47.590299139474695,-122.30450854417992,1277412.73,218791.0,stations_with_opening_dates.csv,Judkins Park Station,
+mercer-island,Mercer Island Station,2,Link 1/2 Line,2026-03-28,,open,47.58819821827744,-122.23323167425758,1294984.13,217696.71,stations_with_opening_dates.csv,Mercer Island Station,
+pinehurst,Pinehurst Station,1,Link 1/2 Line,2026-09-30,,open,47.7233,-122.3239,1273568.15,267388.13,"approx (Wikipedia, rounded)",,added: missing from the file; opened 2026-09-30
