@@ -1,18 +1,21 @@
 """
 Helper functions to compute distance from stations to parcels
 """
+import pandas as pd
+import numpy as np
+from scipy.spatial import cKDTree
 
 AS_OF = pd.Timestamp("2026-10-31")  # status (open/closed/planned) is as of this date
 FT_PER_MI = 5280.0
 MAX_DIST_MI = 3.0  # the long distance table keeps stations within this radius
 
-def parcel_station_distances(points, stations, max_mi=MAX_DIST_MI)
+def parcel_station_distances(points, stations, max_mi=MAX_DIST_MI):
   """
   points: DataFrame with pin, x_ft, y_ft (one row per pin).
   Returns tuple of (long table of every station within max_mi, nearest station per pin).
   """
   # KD tree over station coords to help lookup
-  tree = CKDTree(stations[["x_ft", "y_ft"]].to_numpy())
+  tree = cKDTree(stations[["x_ft", "y_ft"]].to_numpy())
   xy = points[["x_ft", "y_ft"]].to_numpy()
   # find list of stations within radius
   near = tree.query_ball_point(xy, r=max_mi * FT_PER_MI)
